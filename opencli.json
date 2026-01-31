@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "description": "Universal AI Development Platform - Enterprise Autonomous Company Operating System",
+  "homepage": "https://opencli.ai",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/ai-dashboad/opencli/releases/download/v0.1.0/opencli-windows-x86_64.exe",
+      "hash": ""
+    }
+  },
+  "bin": [["opencli-windows-x86_64.exe", "opencli"]],
+  "checkver": {
+    "github": "https://github.com/ai-dashboad/opencli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/ai-dashboad/opencli/releases/download/v$version/opencli-windows-x86_64.exe"
+      }
+    }
+  },
+  "post_install": [
+    "Write-Host '✅ OpenCLI installed successfully!' -ForegroundColor Green",
+    "Write-Host ''",
+    "Write-Host 'Quick Start:' -ForegroundColor Yellow",
+    "Write-Host '  1. Start daemon:  opencli daemon start'",
+    "Write-Host '  2. Submit task:   opencli task submit \"Your task\"'",
+    "Write-Host '  3. Check status:  opencli status'",
+    "Write-Host ''",
+    "Write-Host 'Documentation: https://docs.opencli.ai' -ForegroundColor Cyan"
+  ]
+}
